@@ -1,0 +1,54 @@
+[
+  {
+    "file": "TYPE_01.mp4",
+    "resolution": [
+      1280,
+      720
+    ],
+    "codec": "h264",
+    "fps": 30.0,
+    "duration_seconds": 15.0,
+    "decoded_frames": 450,
+    "expected_frames": 450,
+    "timestamp_interval_errors": 0,
+    "critical_text_unsafe_frames": 0,
+    "critical_text_clipped_frames": 0,
+    "total_end_card_seconds": 4.2,
+    "longest_continuous_end_card_seconds": 4.2,
+    "checks": {
+      "resolution": true,
+      "frame_count": true,
+      "frame_rate": true,
+      "constant_timing": true,
+      "critical_text_inside_5_percent_margins": true,
+      "end_card_hold_at_least_3_seconds": true
+    },
+    "pass": true
+  },
+  {
+    "file": "TYPE_01_defective.mp4",
+    "resolution": [
+      1280,
+      720
+    ],
+    "codec": "h264",
+    "fps": 30.0,
+    "duration_seconds": 15.0,
+    "decoded_frames": 450,
+    "expected_frames": 450,
+    "timestamp_interval_errors": 0,
+    "critical_text_unsafe_frames": 111,
+    "critical_text_clipped_frames": 111,
+    "total_end_card_seconds": 3.7,
+    "longest_continuous_end_card_seconds": 2.3,
+    "checks": {
+      "resolution": true,
+      "frame_count": true,
+      "frame_rate": true,
+      "constant_timing": true,
+      "critical_text_inside_5_percent_margins": false,
+      "end_card_hold_at_least_3_seconds": false
+    },
+    "pass": false
+  }
+]
